@@ -1,47 +1,50 @@
 Conceptos básicos de funciones – Semana 3 Día 2
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Michael Steven Cardenas Ricaurte
+Fecha: 30 de abril del 2026
+Nombre de la rama: michael_cardenas
 
 Responde con tus propias palabras.
 
 1. ¿Qué es una función en JavaScript?
 
-Respuesta:
+Respuesta: una funcion en JavaScript es un bloque de codigo que se usa para realizar una tarea 
+en especifica que la podemos llamar siempre que la necesitemos 
 
 2. ¿Para qué sirve organizar instrucciones dentro de una función?
 
-Respuesta:
+Respuesta: para tener un codigo limpio, efeciente y que tenga logica para que cada paso se ejecute
+como una sola unidad reutilizable 
 
 3. ¿Qué significa entrada en una función?
 
-Respuesta:
+Respuesta: son los datos que recibe la funcion para poder ejecutarse y dar un resultado.
 
 4. ¿Qué significa proceso en una función?
 
-Respuesta:
+Respuesta: son aquellas instrucciones que transforman la entrada en el resultado
 
 5. ¿Qué significa salida en una función?
 
-Respuesta:
+Respuesta: es el resultado de la funcion 
 
 6. ¿Qué hace return en una función?
 
-Respuesta:
+Respuesta: lo que hace return en una funcion es para devolver el resultado de una función y finalizar su ejecución
 
 7. ¿Qué hace el comando npm init -y?
 
-Respuesta:
+Respuesta: lo que haace el comando npm init -y Lo que hace es crear un archivo package.json, que contiene la información básica del proyecto
 
 8. ¿Qué archivo se crea al ejecutar npm init -y?
 
-Respuesta:
+Respuesta: se crea un archivo package.json
 
 9. ¿Por qué una función puede ayudar a repetir una decisión sin escribir todo de nuevo?
 
-Respuesta:
+Respuesta: porque una funcion permite repitrir una decisión y ejecutarla cada vez que la llamemos sin tener que repetir todo de nuevo ya que guarda toda esa logica
 
 10. ¿Cómo se relaciona una función con un proceso comunitario claro?
 
-Respuesta:
+Respuesta: una funcion se relaciona con un proceso comunitario porque ambas organizan desiciones y acciones de una manera clara y estructurada para lograr un objetivo 
+o resultado y poder repitirlo cuando sea necesario
